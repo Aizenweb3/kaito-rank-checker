@@ -1,0 +1,17 @@
+{
+  "name": "kaito-rank-checker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "isomorphic-unfetch": "^3.1.0",
+    "next": "14.2.3",
+    "puppeteer": "^22.13.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
